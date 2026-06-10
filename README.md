@@ -89,7 +89,7 @@ Example:
 <img width="1919" height="905" alt="image" src="https://github.com/user-attachments/assets/11c0d193-8b83-4749-afb2-a4d2f34229c2" />
 
 
-### Topic Analysis
+### Practice Plan
 <img width="1915" height="906" alt="image" src="https://github.com/user-attachments/assets/e5b14a32-fdec-4f20-83b5-8e860c58c80e" />
 
 
